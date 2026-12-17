@@ -1,0 +1,122 @@
+{
+  "captured_at_utc": "2026-12-17T07:45:52.806636+00:00",
+  "markets": {
+    "BTCUSD": {
+      "ticker": {
+        "turnover": 426005156.748302,
+        "symbol": "BTCUSD",
+        "oi_value_usd": "101061487.2715",
+        "close": 45256.0,
+        "time": "2026-12-16T07:43:11.870433Z",
+        "oi_value_symbol": "BTC",
+        "product_id": 84,
+        "volume": 9732.938000000424,
+        "turnover_usd": null,
+        "mark_change_24h": "2.3267",
+        "tags": [
+          "layer_1and2"
+        ],
+        "top_tag": "crypto",
+        "funding_rate": "0.01",
+        "mark_low_24h": "42502.67371746",
+        "contract_type": "perpetual_futures",
+        "underlying_asset_symbol": "BTC",
+        "spot_price": "45273.9",
+        "oi_value": "2232.1550",
+        "oi": "2232.1550",
+        "product_trading_status": "operational",
+        "contract_value": "0.001000000000000000",
+        "ltp_change_24h": "1.8584",
+        "price_band": {
+          "lower_limit": "0.100000000000000000",
+          "upper_limit": "90514.86038882"
+        },
+        "greeks": null,
+        "high": 45361.0,
+        "mark_basis": "-0.00044679",
+        "low": 42496.0,
+        "oi_contracts": "2232155",
+        "quotes": {
+          "ask_iv": null,
+          "bid_iv": null,
+          "mark_iv": "-0.48310833",
+          "ask_size": "18644",
+          "best_ask": "45254",
+          "best_bid": "45253.5",
+          "bid_size": "12246",
+          "impact_mid_price": null
+        },
+        "oi_change_usd_6h": "0.0000",
+        "mark_high_24h": "45352.37170136",
+        "mark_price": "45253.9253899",
+        "tick_size": "0.100000000000000000",
+        "size": 9732938,
+        "open": 44430.3,
+        "leverage": 200,
+        "timestamp": 1797493553053096,
+        "turnover_symbol": "USD",
+        "description": null,
+        "sort_priority": 1,
+        "oi_reduce_only_mode": false
+      },
+      "orderbook": {
+        "symbol": "BTCUSD",
+        "buy": [
+          {
+            "size": 12246,
+            "depth": "12246",
+            "price": "45247.0"
+          },
+          {
+            "size": 15515,
+            "depth": "27761",
+            "price": "45246.5"
+          },
+          {
+            "size": 19698,
+            "depth": "47459",
+            "price": "45246.0"
+          },
+          {
+            "size": 25054,
+            "depth": "72513",
+            "price": "45245.5"
+          },
+          {
+            "size": 31911,
+            "depth": "104424",
+            "price": "45245.0"
+          }
+        ],
+        "sell": [
+          {
+            "size": 18645,
+            "depth": "18645",
+            "price": "45248.0"
+          },
+          {
+            "size": 23869,
+            "depth": "42514",
+            "price": "45248.5"
+          },
+          {
+            "size": 30557,
+            "depth": "73071",
+            "price": "45249.0"
+          },
+          {
+            "size": 39119,
+            "depth": "1.1219E+5",
+            "price": "45249.5"
+          },
+          {
+            "size": 50080,
+            "depth": "1.6227E+5",
+            "price": "45250.0"
+          }
+        ],
+        "last_updated_at": 1797493553977000
+      }
+    }
+  }
+}
